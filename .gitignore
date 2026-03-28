@@ -1,0 +1,32 @@
+# CMake / MSBuild — yeniden üretilir
+JuceSamplerAudioPlugin/build_new/
+**/build/
+**/cmake-build-*/
+**/out/
+
+# JUCE fetch cache (build_new içinde zaten yok sayılır; yedek)
+**/_deps/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Derleme artıkları
+*.pdb
+*.exp
+*.ilk
+*.tlog/
+
+# Yerel yedek klasörleri
+**/kanun_sounds_backup_old/
+
+# Cursor / geçici
+.cursor/
