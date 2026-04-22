@@ -71,3 +71,5 @@ The built VST3 will be in `build/Sampler_artefacts/Release/VST3/`.
 - One velocity layer per note.
 - Filenames use `sharp` instead of `#` (e.g. `a3sharp.wav`) for CMake/JUCE compatibility.
 - Adding new samples requires re-running CMake to regenerate binary data targets.
+- God it was really hard to make i hate c++.
+- At the beginning of the project, only God and I knew how the code worked. Now only God knows se ya.
